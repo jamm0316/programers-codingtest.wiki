@@ -10,7 +10,7 @@
   d. undefinded : NaN 반환
   e. 객체 : 일반적으로 NaN 반환, 그러나 value가 toString, valueOf 메서드를 통해 숫자로 변환될 수 있으면 숫자로 변환
 ---
-사용예)
+### 사용예
 #### 문자열을 숫자로 변환
 ```
 console.log(Number("123")); // 123

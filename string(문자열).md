@@ -12,7 +12,7 @@
 - 주소가 할당되지 않는 데이터들은 추후 자바스크립트 가비지 컬렉터(JavaScript Garbage Collector)에 의해 삭제된다.
 
 #### 예시
-```
+```javascript
 ex) +=로 새로운 문자열 만들기
 str_1 = 'hello world'       //'hello world'라는 데이터가 저장된 주소를 str_1에 할당
 str_2 = 'my name is evan'   //'my name is evan' 라는 데이터가 저장된 주소를 str_2에 할당

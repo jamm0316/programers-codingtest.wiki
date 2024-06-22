@@ -13,7 +13,7 @@
 
 #### 예시
 ```javascript
-ex) +=로 새로운 문자열 만들기
+// ex) +=로 새로운 문자열 만들기
 str_1 = 'hello world'       //'hello world'라는 데이터가 저장된 주소를 str_1에 할당
 str_2 = 'my name is evan'   //'my name is evan' 라는 데이터가 저장된 주소를 str_2에 할당
 

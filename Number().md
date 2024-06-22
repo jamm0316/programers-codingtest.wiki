@@ -37,7 +37,7 @@ console.log(Number(undefined)); // NaN
 console.log(Number({})); // NaN
 console.log(Number({value: 42})); // NaN
 ```
-```
+```javascript
 // 객체가 `toString` 또는 `valueOf` 메서드를 통해 숫자로 변환될 수 있는 경우
 let obj = {
   valueOf: function() {

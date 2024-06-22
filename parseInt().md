@@ -11,7 +11,7 @@
 ---
 ### 사용예
 #### 기본 사용법
-```
+```javascript
 // 기본 사용법: 10진수로 변환
 console.log(parseInt("123")); // 123
 
@@ -22,17 +22,17 @@ console.log(parseInt("1010", 2)); // 10
 console.log(parseInt("1A", 16)); // 26
 ```
 #### 공백 제거
-```
+```javascript
 // 문자열 앞뒤의 공백은 무시됩니다
 console.log(parseInt("  123  ")); // 123
 ```
 #### 잘못된 진수 처리
-```
+```javascript
 // 잘못된 진수는 NaN을 반환합니다
 console.log(parseInt("123", 37)); // NaN
 ```
 #### 자동 진수 추론 (비권장)
-```
+```javascript
 // "0x"로 시작하는 경우 16진수로 해석
 console.log(parseInt("0x1A")); // 26
 

@@ -12,7 +12,7 @@
 ---
 ### 사용예
 #### 문자열을 숫자로 변환
-```
+```javascript
 console.log(Number("123")); // 123
 console.log(Number("123.45")); // 123.45
 console.log(Number("123abc")); // NaN
@@ -20,20 +20,20 @@ console.log(Number("")); // 0
 console.log(Number(" ")); // 0
 ```
 #### 부울 값을 숫자로 변환
-```
+```javascript
 console.log(Number(true)); // 1
 console.log(Number(false)); // 0
 ```
 #### null을 숫자로 변환
-```
+```javascript
 console.log(Number(null)); // 0
 ```
 #### undefined를 숫자로 변환
-```
+```javascript
 console.log(Number(undefined)); // NaN
 ```
 #### 객체를 숫자로 변환
-```
+```javascript
 console.log(Number({})); // NaN
 console.log(Number({value: 42})); // NaN
 ```
@@ -47,7 +47,7 @@ let obj = {
 console.log(Number(obj)); // 42
 ```
 #### 배열을 숫자로 변환
-```
+```javascript
 console.log(Number([1, 2, 3])); // NaN
 console.log(Number([10])); // 10
 console.log(Number([])); // 0

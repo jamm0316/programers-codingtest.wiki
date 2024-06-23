@@ -66,7 +66,7 @@ console.log(substr); // "ell"
 const slicedStr = str.slice(1, 4);
 console.log(slicedStr); // "ell"
 ```
-#### toLowerCase()
+### toLowerCase()
 - 문자열을 소문자로 변환.
 ```javascript
 const lowerStr = str.toLowerCase();

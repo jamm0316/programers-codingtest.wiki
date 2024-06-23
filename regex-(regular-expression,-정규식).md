@@ -15,6 +15,7 @@ const regex = /pattern/flags;
 g: 전체 문자열에서 모든 패턴을 찾음 (global)
 i: 대소문자 구분 안 함 (ignore case)
 m: 여러 줄에 걸쳐 패턴을 찾음 (multiline)
+
 ---
 
 ### 기초 명령어
@@ -48,6 +49,7 @@ m: 여러 줄에 걸쳐 패턴을 찾음 (multiline)
     - (abc) : abc와 일치하는 부분을 그룹화
     - (?:abc) : 캡처하지 않는 그룹화
     - (?<name>abc) : 이름 있는 캡처 그룹 (ES6+)
+
 ---
 
 ### 정규식으로 사용할 수 있는 함수(예)

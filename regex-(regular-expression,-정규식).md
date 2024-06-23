@@ -36,19 +36,50 @@ m: 여러 줄에 걸쳐 패턴을 찾음 (multiline)
     - [A-Z] : A부터 Z까지의 문자 (대문자)
     - [0-9] : 0부터 9까지의 숫자
 - 반복
-    - * : 0회 이상 반복
-    - + : 1회 이상 반복
-    - ? : 0회 또는 1회 반복
+    - '*' : 0회 이상 반복
+    - '+' : 1회 이상 반복
+    - '?' : 0회 또는 1회 반복
     - {n} : 정확히 n회 반복
     - {n,} : 최소 n회 이상 반복
     - {n,m} : 최소 n회에서 최대 m회 반복
 - 앵커
-    - ^ : 문자열의 시작
-    - $ : 문자열의 끝
+    - '^' : 문자열의 시작
+    - '$' : 문자열의 끝
 - 그룹화와 캡처
     - (abc) : abc와 일치하는 부분을 그룹화
     - (?:abc) : 캡처하지 않는 그룹화
     - (?<name>abc) : 이름 있는 캡처 그룹 (ES6+)
+
+#### 임의의 한 문자 찾기
+```javascript
+const regex = /.a/;
+console.log(regex.test("cat")); // true
+```
+#### 숫자 찾기
+```javascript
+const regex = /\d+/;
+console.log(regex.test("12345")); // true
+```
+#### 단어 경계 찾기
+```javascript
+const regex = /\bword\b/;
+console.log(regex.test("word boundary")); // true
+```
+#### 문자 클래스 사용
+```javascript
+const regex = /[a-zA-Z]/;
+console.log(regex.test("abcDEF")); // true
+```
+#### 반복 사용
+```javascript
+const regex = /\d{2,4}/;
+console.log(regex.test("123")); // true (2-4 자리 숫자)
+```
+#### 그룹화와 캡처
+```javascript
+const regex = /(abc)+/;
+console.log(regex.test("abcabc")); // true
+```
 
 ---
 

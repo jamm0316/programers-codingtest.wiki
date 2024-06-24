@@ -16,6 +16,7 @@ arr.map(callback(element, index, array), thisArg));
 - 'callback'함수에서 this로 사용할 값
 
 ## 사용예
+
 ###기본 사용법: 배열의 각 요소를 두 배로 만드는 예제입니다.
 ```javascript
 const numbers = [1, 2, 3, 4];

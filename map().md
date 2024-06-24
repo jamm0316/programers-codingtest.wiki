@@ -17,7 +17,7 @@ arr.map(callback(element, index, array), thisArg));
 
 ## 사용예
 
-###기본 사용법: 배열의 각 요소를 두 배로 만드는 예제입니다.
+### 기본 사용법: 배열의 각 요소를 두 배로 만드는 예제입니다.
 ```javascript
 const numbers = [1, 2, 3, 4];
 const doubled = numbers.map(number => number * 2);

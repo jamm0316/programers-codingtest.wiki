@@ -44,7 +44,7 @@ console.log(index); // 1
 const hasTwo = list.includes(2);
 console.log(hasTwo); // true
 ```
-### splice()
+### [splice()](https://github.com/jamm0316/programers-codingtest/wiki/arr.splice())
 - 배열의 기존 요소를 삭제 또는 교체하거나 새 요소를 추가하여 배열의 내용을 변경합니다.
 ```javascript
 list.splice(1, 1, 10); // 인덱스 1에서 1개의 요소를 제거하고 10을 추가

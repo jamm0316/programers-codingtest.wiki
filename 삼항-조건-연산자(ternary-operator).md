@@ -25,8 +25,8 @@ let stack = [];
 return stack.length === 0 ? 1 : 0;  // return : 0
 
 if (stack.length === 0) {
-        return 1
+        return 1;
     } else {
-        return 0
+        return 0;
     }  // return 0
 ```

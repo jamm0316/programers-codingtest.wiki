@@ -12,7 +12,7 @@ let array2 = [...array1];
 console.log(array2);  // 출력: [1, 2, 3]
 ```
 
-###배열 병합
+### 배열 병합
 ```javascript
 let array1 = [1, 2, 3];
 let array2 = [4, 5, 6];

@@ -38,7 +38,7 @@ console.log(list); // [0, 2, 3]
 const index = list.indexOf(2);
 console.log(index); // 1
 ```
-### includes()
+### [includes()](https://github.com/jamm0316/programers-codingtest/wiki/arr.includes())
 - 배열에 특정 요소가 포함되어 있는지 확인합니다.
 ```javascript
 const hasTwo = list.includes(2);

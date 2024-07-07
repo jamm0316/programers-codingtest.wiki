@@ -56,7 +56,7 @@ console.log(list); // [0, 10, 3]
 const newList = list.slice(1, 3);
 console.log(newList); // [10, 3]
 ```
-### map()
+### [map()](https://github.com/jamm0316/programers-codingtest/wiki/Array.map())
 - 배열 내의 모든 요소에 대해 제공된 함수를 호출한 결과를 모아 새로운 배열을 생성합니다.
 ```javascript
 const squaredList = list.map(x => x * 2);

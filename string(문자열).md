@@ -90,3 +90,13 @@ console.log(newStr); // "hippo"
 const splitStr = str.split("e");
 console.log(splitStr); // ["h", "llo"]
 ```
+
+### [startsWith()]()
+- 문자열이 특정 문자 또는 문자열로 시작하는지 확인할 때 사용. 이 메서드는 대소문자를 구분하며, 특정 위치에서부터 시작하는지 확인할 수도 있음.  
+그 결과를 boolean 값으로 반환합니다.
+
+```javascript
+let str = "Hello, world!";
+console.log(str.startsWith("Hello")); // true
+console.log(str.startsWith("world")); // false
+```

@@ -1,21 +1,21 @@
-## 개요
+## 1. 개요
 문자열이 특정 문자 또는 문자열로 시작하는지 확인할 때 사용. 이 메서드는 대소문자를 구분하며, 특정 위치에서부터 시작하는지 확인할 수도 있음.  
 그 결과를 boolean 값으로 반환합니다.
 
-## 기본 형태
+## 2. 기본 형태
 ```javascript
 string.startsWith(searchString, position)
 ```
 
-## 매개변수
-### searchString  
+## 3. 매개변수
+### a. searchString  
 - 확인하려는 문자열. 필수 매개변수입니다.
-### position
+### b. position
 - 확인을 시작할 위치. 기본값은 0입니다. 선택적 매개변수입니다.
-### 반환값
+### c. 반환값
 - boolean: 주어진 문자열이 searchString으로 시작하면 true, 그렇지 않으면 false를 반환합니다.
 
-## 사용 예시
+## 4. 사용 예시
 ```javascript
 // 기본 사용 예시
 let str = "Hello, world!";

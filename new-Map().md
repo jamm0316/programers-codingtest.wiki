@@ -17,7 +17,7 @@ const map = new Map()  // create empthy Map
 ## 메서드
 #### [set(key, value)](https://github.com/jamm0316/programers-codingtest/wiki/map.set())
 - 키-값 쌍을 Map에 추가합니다.
-#### get(key)
+#### [get(key)](https://github.com/jamm0316/programers-codingtest/wiki/Map.get())
 - 주어진 키에 대응하는 값을 반환합니다.
 #### [has(key)](https://github.com/jamm0316/programers-codingtest/wiki/map.has())
 - 특정 키가 Map에 존재하는지 여부를 반환합니다.

@@ -19,7 +19,7 @@ const map = new Map()  // create empthy Map
 - 키-값 쌍을 Map에 추가합니다.
 #### get(key)
 - 주어진 키에 대응하는 값을 반환합니다.
-#### has(key)
+#### [has(key)](https://github.com/jamm0316/programers-codingtest/wiki/map.has())
 - 특정 키가 Map에 존재하는지 여부를 반환합니다.
 #### delete(key)
 - 특정 키에 해당하는 요소를 삭제합니다.

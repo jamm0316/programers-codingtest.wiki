@@ -27,7 +27,7 @@ const map = new Map()  // create empthy Map
 - 모든 요소를 삭제합니다.
 #### size
 - Map에 저장된 요소의 개수를 반환합니다.
-#### forEach(callback)
+#### [forEach(callback)](https://github.com/jamm0316/programers-codingtest/wiki/map.forEach)
 - 각 키-값 쌍에 대해 콜백 함수를 호출합니다.
 
 ## 사용예

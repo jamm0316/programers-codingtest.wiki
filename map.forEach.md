@@ -23,3 +23,36 @@ function callbackFunction(value, key, map) {
 #### thisArg(선택사항)
 - callbackFunction을 사용할 때 this로 사용할 값.
 - 비워두면 undefined 사용
+
+## 사용예
+#### 예제 1: 기본 사용법
+```javascript
+const map = new Map();
+map.set('key1', 'value1');
+map.set('key2', 'value2');
+
+map.forEach((value, key) => {
+    console.log(`${key}: ${value}`);
+});
+// 출력:
+// key1: value1
+// key2: value2
+```
+
+예제 2: thisArg 사용
+```javascript
+const map = new Map();
+map.set('key1', 'value1');
+map.set('key2', 'value2');
+
+const obj = {
+    prefix: 'Key is',
+};
+
+map.forEach(function(value, key) {
+    console.log(`${this.prefix} ${key}, Value is ${value}`);
+}, obj);
+// 출력:
+// Key is key1, Value is value1
+// Key is key2, Value is value2
+```

@@ -1,20 +1,20 @@
-## 1. 개요
+## 개요
 - **key-value 객체** : 'Map' 객체는 javascript 내장 객체로, key(키) - value(값) 쌍을 저장하여 관리하기 위해 사용
 - **접근, 수정 가능** : 각 key(키)는 유일하며, 이를 통해 접근하거나 value(값)를 수정할 수 있음.
 - **순서 반복 가능** : 삽인된 순서를 기억하므로, 순서대로 key - value 쌍을 반복(iterate)할 수 있음.
 
-## 2. 기본형태
+## 기본형태
 ```javascript
 const map = new Map()  // create empthy Map
 ```
 
-## 3. 매개변수
-#### a. 이터러블(iterable) 객체
+## 매개변수
+#### 이터러블(iterable) 객체
 - 이터러블 객체 받아 초기화
-#### b. [key, value]
+#### [key, value]
 - 키-값 쌍의 배열을 받음
 
-## 4. 메서드
+## 메서드
 #### set(key, value)
 - 키-값 쌍을 Map에 추가합니다.
 #### get(key)
@@ -30,8 +30,8 @@ const map = new Map()  // create empthy Map
 #### forEach(callback)
 - 각 키-값 쌍에 대해 콜백 함수를 호출합니다.
 
-## 5. 사용예
-#### a. 기본적인 사용법
+## 사용예
+#### 기본적인 사용법
 ```javascript
 const map = new Map();
 
@@ -57,7 +57,7 @@ map.clear();
 console.log(map.size); // 0
 ```
 
-#### b. 초기화 시 이터러블 객체 사용
+#### 초기화 시 이터러블 객체 사용
 ```javascript
 const initialEntries = [['key1', 'value1'], ['key2', 'value2']];
 const map = new Map(initialEntries);
@@ -66,7 +66,7 @@ console.log(map.get('key1')); // 'value1'
 console.log(map.size); // 2
 ```
 
-#### c. 반복(iteration)  
+#### 반복(iteration)  
 Map 객체는 삽입된 순서대로 반복할 수 있습니다. for...of 루프나 forEach 메서드를 사용할 수 있습니다.
 
 ```javascript

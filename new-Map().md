@@ -15,7 +15,7 @@ const map = new Map()  // create empthy Map
 - 키-값 쌍의 배열을 받음
 
 ## 메서드
-#### set(key, value)
+#### [set(key, value)](https://github.com/jamm0316/programers-codingtest/wiki/map.set())
 - 키-값 쌍을 Map에 추가합니다.
 #### get(key)
 - 주어진 키에 대응하는 값을 반환합니다.

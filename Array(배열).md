@@ -74,3 +74,9 @@ console.log(filteredList); // [10]
 const sum = list.reduce((accumulator, currentValue) => accumulator + currentValue, 0);
 console.log(sum); // 13
 ```
+
+### [forEach()](https://github.com/jamm0316/programers-codingtest/wiki/Array.forEach())
+-  배열을 순회하며 callbackFunction을 호출합니다.
+```javascript
+array.forEach(callbackFunction(currentValue, index, array), thisArg)
+```

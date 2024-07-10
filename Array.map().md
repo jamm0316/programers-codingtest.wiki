@@ -5,7 +5,7 @@
 
 ## 반환값
 - callbackFunction에서 정의한 함수의 return값을 요소를 순환하며 실행하고, 이들을 배열의 형태로 반환
-- [array.forEach]()와 다른점은 배열의 형태로 반환한다는 것이다.
+- [array.forEach](https://github.com/jamm0316/programers-codingtest/wiki/Array.forEach()) 메서드와 다른 점은 배열을 반환한다는 점이며, forEach()메서드는 값을 반환한다.
 
 ## 기본형태
 ```javascript

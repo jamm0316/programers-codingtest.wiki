@@ -4,6 +4,7 @@
 
 ## 반환값
 - callbackFuction에서 정의한 return값을 각각의 요소를 순환하며 반환
+- [array.map()](https://github.com/jamm0316/programers-codingtest/wiki/Array.map()) 메서드와 다른 점은 단순히 값을 반환한다는 점이며, map()메서드는 배열을 반환한다.
 
 ## 기본형태
 ```javascript

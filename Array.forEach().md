@@ -18,6 +18,9 @@ Array.forEach(callbackFunction(currentValue, index, array), thisAgr)
 - callbackFunction을 사용할 때 this로 사용할 값
 - 이 매개변수를 생략하면 'undefinded'가 사용됨
 
+> [!tip]
+> 매개변수를 생략하면, 단지 callbackFuction에 해당 인자값을 사용하지 않을 뿐 default된 값은 없다.
+
 ## 사용예
 #### 예제 1: 기본 사용법
 - 배열의 각 요소를 콘솔에 출력하는 예제입니다.

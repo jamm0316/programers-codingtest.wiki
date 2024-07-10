@@ -2,6 +2,9 @@
 - 배열의 각 요소에 대해 제공된 callbackFunction을 한번씩 실행하는 javasrcipt 배열 메서드
 - 배열에 대해 반복하면서(iterate) 요소에 대해 특정 작업을 수행할 때 유용
 
+## 반환값
+- callbackFuction에서 정의한 return값을 각각의 요소를 순환하며 반환
+
 ## 기본형태
 ```javascript
 Array.forEach(callbackFunction(currentValue, index, array), thisAgr)

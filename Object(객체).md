@@ -4,7 +4,7 @@
 - Object는 정적메서드 제공으로 객체 조작가능
 
 ## 주요메서드
-### [Object.keys(obj)]()
+### [Object.keys(obj)](https://github.com/jamm0316/programers-codingtest/wiki/Object.keys())
 - 객체의 열거 가능한 속성 이름(key)을 배열([])로 반환.
 ```javascript
 const person = { name: 'Alice', age: 25 };

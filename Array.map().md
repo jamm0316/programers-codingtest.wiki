@@ -3,6 +3,10 @@
 - 배열의 각 요소를 순환하며 콜백함수를 호출
 - 그 결과를 모아 새로운 배열을 만들며, 기존 배열은 유지한다.
 
+## 반환값
+- callbackFunction에서 정의한 함수의 return값을 요소를 순환하며 실행하고, 이들을 배열의 형태로 반환
+- [array.forEach]()와 다른점은 배열의 형태로 반환한다는 것이다.
+
 ## 기본형태
 ```javascript
 arr.map(callback(element, index, array), thisArg));

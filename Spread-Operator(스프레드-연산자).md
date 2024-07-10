@@ -1,7 +1,7 @@
 > [!tip]
-> 스프레드 연산자가 메서드와 함께 쓰일 때는 제일 마지막에 스프레드 연산자가 실행된다.
-> [해시 / 베스트앨범 문제]()
-> ex. result = [...sortedSongTable].slice(0,2).map(song => song.id)
+> 스프레드 연산자가 메서드와 함께 쓰일 때는 제일 마지막에 스프레드 연산자가 실행된다.  
+> [해시 / 베스트앨범 문제](https://github.com/jamm0316/programers-codingtest/blob/main/lv.3/%ED%95%B4%EC%8B%9C/%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%9D%8C%EB%B0%98/best_album.js)  
+> ex. result = [...sortedSongTable].slice(0,2).map(song => song.id)  
 > 위 예제의 경우 sortedSongTable의 0~1까지의 요소를 찾고, 요소중 song.id값을 반환한 후, 이를 스프레드 하는 순서로 진행된다.
 
 ## 1. 개요
